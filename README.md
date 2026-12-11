@@ -6,5 +6,4 @@
     python mathtool.py solve
     python mathtool.py solve -a 1 -b -3 -c 2
 
-В tests.txt записаны 20 команд с ожидаемыми результатами и кодами возврата.
-В main.py находится учебный пример из первой части работы.
+
